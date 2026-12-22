@@ -1,6 +1,6 @@
 cask "earshot" do
-  version "0.2.6"
-  sha256 "dcbb03206286aafffaaca096f27ec9c6087849781c9ee54d12c07b3f1e9901ca"
+  version "0.2.7"
+  sha256 "7b91362388202b52859c78a107bea94877a78e933273ed1263abfedc137d58f4"
 
   url "https://github.com/halfwoods/earshot/releases/download/v#{version}/Earshot-#{version}.dmg"
   name "Earshot"
